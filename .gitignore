@@ -1,0 +1,13 @@
+build/
+install/
+log/
+src_backup/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.swp
+src/mobile_robot_multimap/scripts/generate_home_assets.py
+.vscode/
+.idea/

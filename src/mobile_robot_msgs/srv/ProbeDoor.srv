@@ -1,0 +1,7 @@
+string from_map
+string to_map
+---
+bool success
+bool is_open
+float32 min_clearance
+string message

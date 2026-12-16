@@ -1,0 +1,452 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2420" width="100%" height="100%" text-rendering="geometricPrecision" shape-rendering="geometricPrecision" style="background-color: #0d1117; border-radius: 14px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262d" stroke-width="1.2"/>
+    </pattern>
+
+    <linearGradient id="bg_grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d13"/>
+      <stop offset="50%" stop-color="#0f1520"/>
+      <stop offset="100%" stop-color="#090d13"/>
+    </linearGradient>
+
+    <linearGradient id="l1_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="100%" stop-color="#1158c7"/>
+    </linearGradient>
+    <linearGradient id="l1_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13233a"/>
+      <stop offset="100%" stop-color="#0b1626"/>
+    </linearGradient>
+
+    <linearGradient id="l2_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8957e5"/>
+      <stop offset="100%" stop-color="#6e40c9"/>
+    </linearGradient>
+    <linearGradient id="l2_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#221538"/>
+      <stop offset="100%" stop-color="#140b24"/>
+    </linearGradient>
+
+    <linearGradient id="l3_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d29922"/>
+      <stop offset="100%" stop-color="#b0780c"/>
+    </linearGradient>
+    <linearGradient id="l3_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a1e0b"/>
+      <stop offset="100%" stop-color="#160e03"/>
+    </linearGradient>
+
+    <linearGradient id="l4_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238636"/>
+      <stop offset="100%" stop-color="#196c2e"/>
+    </linearGradient>
+    <linearGradient id="l4_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102a1c"/>
+      <stop offset="100%" stop-color="#06170d"/>
+    </linearGradient>
+
+    <linearGradient id="l5_header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#30363d"/>
+      <stop offset="100%" stop-color="#21262d"/>
+    </linearGradient>
+    <linearGradient id="l5_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon_grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f6feb"/>
+      <stop offset="35%" stop-color="#8957e5"/>
+      <stop offset="70%" stop-color="#d29922"/>
+      <stop offset="100%" stop-color="#238636"/>
+    </linearGradient>
+
+    <clipPath id="clip_l1"><rect x="50" y="180" width="1700" height="260" rx="14"/></clipPath>
+    <clipPath id="clip_l2"><rect x="50" y="520" width="1700" height="460" rx="14"/></clipPath>
+    <clipPath id="clip_l3"><rect x="50" y="1060" width="1700" height="300" rx="14"/></clipPath>
+    <clipPath id="clip_l4"><rect x="50" y="1440" width="1700" height="330" rx="14"/></clipPath>
+    <clipPath id="clip_l5"><rect x="50" y="1850" width="1700" height="320" rx="14"/></clipPath>
+
+    <marker id="arrow_blue" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#58a6ff"/>
+    </marker>
+    <marker id="arrow_purple" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#bc8cff"/>
+    </marker>
+    <marker id="arrow_amber" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#d29922"/>
+    </marker>
+    <marker id="arrow_green" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 Z" fill="#3fb950"/>
+    </marker>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1800" height="2420" fill="url(#bg_grad)"/>
+  <rect width="1800" height="2420" fill="url(#grid)"/>
+
+  <!-- Top Title Ribbon -->
+  <rect x="0" y="0" width="1800" height="60" fill="#161b22"/>
+  <rect x="0" y="56" width="1800" height="4" fill="url(#ribbon_grad)"/>
+
+  <rect x="40" y="14" width="95" height="32" rx="16" fill="#1f6feb" stroke="#58a6ff" stroke-width="1.5"/>
+  <text x="87" y="35" fill="#ffffff" font-size="15px" font-weight="900" text-anchor="middle" letter-spacing="1px">ROS 2</text>
+  <text x="150" y="36" fill="#f0f6fc" font-size="19px" font-weight="800">Humble • Workshop 4 Dual-Stack C++ / Python Multi-Map Home Navigation System Architecture</text>
+
+  <rect x="1500" y="14" width="250" height="32" rx="16" fill="#238636" stroke="#3fb950" stroke-width="1.5"/>
+  <text x="1625" y="35" fill="#ffffff" font-size="14px" font-weight="900" text-anchor="middle">● 55 CHECKS · 11 MILESTONES</text>
+
+  <!-- Title Banner -->
+  <g transform="translate(0, 75)">
+    <text x="900" y="38" font-size="34px" font-weight="900" fill="#58a6ff" text-anchor="middle" letter-spacing="1.2px">END-TO-END MULTI-MAP NAVIGATION, DOOR SELF-HEALING &amp; DOCKING</text>
+    <text x="900" y="72" font-size="19px" font-weight="700" fill="#8b949e" text-anchor="middle">SQLite Dijkstra Wormholes • 5 Hz Map Switching • LiDAR /probe_door • NO_GO &amp; SLOW_ZONE • AprilTag 36h11 Dock • Pi Edge</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 1: CLIENTS, RVIZ2 INTERACTION & CUSTOM IDLS (M4, M5, M7, M8, M10)   -->
+  <!-- ========================================================================= -->
+  <g id="layer_1">
+    <rect x="50" y="180" width="1700" height="260" rx="14" fill="url(#l1_card)" stroke="#388bfd" stroke-width="2.5"/>
+    <rect x="50" y="180" width="1700" height="48" fill="url(#l1_header)" clip-path="url(#clip_l1)"/>
+    <text x="900" y="211" font-size="18px" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1px">LAYER 1: CLI CLIENTS, RVIZ2 INTERACTIVE HUD &amp; CUSTOM INTERFACES (M4, M5, M7, M8, M10)</text>
+
+    <g transform="translate(80, 242)">
+      <rect width="395" height="180" rx="10" fill="#0d1117" stroke="#1f6feb" stroke-width="1.5"/>
+      <text x="197" y="32" font-size="16px" font-weight="900" fill="#58a6ff" text-anchor="middle">🧭 multi_map_client / send_multimap_goal</text>
+      <text x="197" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">C++ &amp; Python CLI Dispatchers (M5 / M10)</text>
+      <text x="197" y="88" font-size="13px" fill="#c9d1d9" text-anchor="middle">Rooms, Locations, Coords &amp; --patrol</text>
+      <text x="197" y="112" font-size="13px" fill="#8b949e" text-anchor="middle">--loops · --dwell · --return-dock · --schedule · --force</text>
+      <rect x="25" y="132" width="345" height="30" rx="6" fill="#161b22"/>
+      <text x="197" y="152" font-size="13px" font-family="monospace" font-weight="700" fill="#58a6ff" text-anchor="middle">/multi_map_navigate · /patrol_rooms</text>
+    </g>
+
+    <g transform="translate(495, 242)">
+      <rect width="395" height="180" rx="10" fill="#0d1117" stroke="#1f6feb" stroke-width="1.5"/>
+      <text x="197" y="32" font-size="19px" font-weight="900" fill="#58a6ff" text-anchor="middle">🗄️ wormhole_recorder (C++ &amp; Py)</text>
+      <text x="197" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Database &amp; Door/Zone CLI Tool (M3 / M7 / M8)</text>
+      <text x="197" y="88" font-size="13px" fill="#c9d1d9" text-anchor="middle">add-room · record-location · record-wormhole</text>
+      <text x="197" y="112" font-size="13px" fill="#8b949e" text-anchor="middle">set-door · probe-door · add-zone (--click) · set-zone</text>
+      <rect x="25" y="132" width="345" height="30" rx="6" fill="#161b22"/>
+      <text x="197" y="152" font-size="13px" font-family="monospace" font-weight="700" fill="#58a6ff" text-anchor="middle">database/wormholes.db (SQLite3)</text>
+    </g>
+
+    <g transform="translate(910, 242)">
+      <rect width="395" height="180" rx="10" fill="#0d1117" stroke="#1f6feb" stroke-width="1.5"/>
+      <text x="197" y="32" font-size="19px" font-weight="900" fill="#58a6ff" text-anchor="middle">🖥️ RViz2 Multi-Map HUD</text>
+      <text x="197" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">multimap_navigation.rviz (M6 / M7 / M8)</text>
+      <text x="197" y="88" font-size="13px" fill="#c9d1d9" text-anchor="middle">Nav2 Goal &amp; 2D Goal Pose Cross-Room Proxy</text>
+      <text x="197" y="112" font-size="13px" fill="#8b949e" text-anchor="middle">Interact Cubes (Doors) + Publish Point (Zones)</text>
+      <rect x="25" y="132" width="345" height="30" rx="6" fill="#161b22"/>
+      <text x="197" y="152" font-size="13px" font-family="monospace" font-weight="700" fill="#58a6ff" text-anchor="middle">/wormhole_markers · /battery_marker</text>
+    </g>
+
+    <g transform="translate(1325, 242)">
+      <rect width="395" height="180" rx="10" fill="#0d1117" stroke="#1f6feb" stroke-width="1.5"/>
+      <text x="197" y="32" font-size="19px" font-weight="900" fill="#58a6ff" text-anchor="middle">⚡ mobile_robot_msgs (M4)</text>
+      <text x="197" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">8 Custom Workshop 4 IDLs</text>
+      <text x="197" y="88" font-size="13px" fill="#c9d1d9" text-anchor="middle">MultiMapNavigate · PatrolRooms · RobotStatus</text>
+      <text x="197" y="112" font-size="13px" fill="#8b949e" text-anchor="middle">SetWormholeState · ProbeDoor · SetZone · SetBattery</text>
+      <rect x="25" y="132" width="345" height="30" rx="6" fill="#161b22"/>
+      <text x="197" y="152" font-size="13px" font-family="monospace" font-weight="700" fill="#58a6ff" text-anchor="middle">C++ (rclcpp) + Python (rclpy) Bindings</text>
+    </g>
+  </g>
+
+  <g id="conn_1_to_2">
+    <line x1="900" y1="440" x2="900" y2="520" stroke="#58a6ff" stroke-width="3" marker-end="url(#arrow_blue)"/>
+    <rect x="610" y="460" width="580" height="40" rx="20" fill="#161b22" stroke="#388bfd" stroke-width="2"/>
+    <text x="900" y="485" font-size="14px" font-weight="800" fill="#58a6ff" text-anchor="middle" font-family="monospace">🎯 MultiMapNavigate · PatrolRooms · Service Calls</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 2: MODULAR MULTI-MAP ENGINE & SQLITE DIJKSTRA GRAPH (M3,M5,M7-M10)  -->
+  <!-- ========================================================================= -->
+  <g id="layer_2">
+    <rect x="50" y="520" width="1700" height="460" rx="14" fill="url(#l2_card)" stroke="#8957e5" stroke-width="2.5"/>
+    <rect x="50" y="520" width="1700" height="48" fill="url(#l2_header)" clip-path="url(#clip_l2)"/>
+    <text x="900" y="551" font-size="18px" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1px">LAYER 2: MODULAR DUAL-STACK MULTI-MAP ENGINE &amp; SQLITE DIJKSTRA GRAPH (M3, M5, M7–M10)</text>
+
+    <!-- Card 2.1: Core MultiMapNavigator -->
+    <g transform="translate(80, 582)">
+      <rect width="395" height="375" rx="10" fill="#0d1117" stroke="#8957e5" stroke-width="1.5"/>
+      <text x="197" y="35" font-size="20px" font-weight="900" fill="#bc8cff" text-anchor="middle">🧠 MultiMapNavigator</text>
+      <text x="197" y="62" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Core Host (use_cpp:=true / use_py:=true)</text>
+      <rect x="20" y="80" width="355" height="272" rx="8" fill="#161b22"/>
+      <text x="35" y="110" font-size="14px" font-weight="700" fill="#58a6ff">● Multi-Room Routing &amp; Preemption (M5)</text>
+      <text x="50" y="138" font-size="13px" fill="#c9d1d9">↳ WormholeDatabase Dijkstra Shortest Path</text>
+      <text x="50" y="165" font-size="13px" fill="#c9d1d9">↳ Named Semantic Location Resolver (13 Spots)</text>
+      <text x="50" y="192" font-size="13px" fill="#c9d1d9">↳ 5 Hz Auto-Wormhole Threshold Map Switch</text>
+      <text x="35" y="228" font-size="14px" font-weight="700" fill="#3fb950">● Live Speed &amp; RViz Goal Bridge</text>
+      <text x="50" y="255" font-size="13px" fill="#c9d1d9">↳ /navigate_to_pose &amp; /goal_pose Interception</text>
+      <text x="50" y="282" font-size="13px" fill="#c9d1d9">↳ Dynamic max_speed (0.05..1.0 m/s)</text>
+      <text x="50" y="309" font-size="13px" fill="#c9d1d9">↳ Dock Click Snap -> charging_dock Align</text>
+    </g>
+
+    <!-- Card 2.2: DoorManager & ZoneManager -->
+    <g transform="translate(495, 582)">
+      <rect width="395" height="375" rx="10" fill="#0d1117" stroke="#8957e5" stroke-width="1.5"/>
+      <text x="197" y="35" font-size="20px" font-weight="900" fill="#bc8cff" text-anchor="middle">🚪 Door &amp; Zone Modules</text>
+      <text x="197" y="62" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Modular Safety &amp; Rerouting (M7 &amp; M8)</text>
+
+      <g transform="translate(20, 80)">
+        <rect width="355" height="126" rx="8" fill="#161b22" stroke="#f85149" stroke-width="1"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#ff7b72" text-anchor="middle">DoorManager (M7)</text>
+        <text x="177" y="52" font-size="12.5px" fill="#c9d1d9" text-anchor="middle">/set_wormhole_state · /probe_door · RViz Cubes</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">LiDAR auto_door_detect + 0.85m Wait-at-Door</text>
+        <text x="177" y="102" font-size="12px" font-family="monospace" fill="#ff7b72" text-anchor="middle">/closed_doors_cloud + Mid-Run Replan</text>
+      </g>
+
+      <g transform="translate(20, 224)">
+        <rect width="355" height="128" rx="8" fill="#161b22" stroke="#d29922" stroke-width="1"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#d29922" text-anchor="middle">ZoneManager (M8)</text>
+        <text x="177" y="52" font-size="12.5px" fill="#c9d1d9" text-anchor="middle">/set_zone · Point-in-Polygon Ray Casting</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">NO_GO Keep-Out Mask + SLOW_ZONE Throttle</text>
+        <text x="177" y="102" font-size="12px" font-family="monospace" fill="#d29922" text-anchor="middle">/zone_obstacles_cloud · speed_limit restore</text>
+      </g>
+    </g>
+
+    <!-- Card 2.3: BatteryGuard & PatrolManager -->
+    <g transform="translate(910, 582)">
+      <rect width="395" height="375" rx="10" fill="#0d1117" stroke="#8957e5" stroke-width="1.5"/>
+      <text x="197" y="35" font-size="20px" font-weight="900" fill="#bc8cff" text-anchor="middle">🔋 Battery &amp; Patrols</text>
+      <text x="197" y="62" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Autonomous Endurance (M9 &amp; M10)</text>
+
+      <g transform="translate(20, 80)">
+        <rect width="355" height="126" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#3fb950" text-anchor="middle">BatteryGuard (M9)</text>
+        <text x="177" y="52" font-size="12.5px" fill="#c9d1d9" text-anchor="middle">Pre-Trip Round-Trip Margin + Auto-Dock Detour</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">Stage-2 Alignment Wait + Auto-Resume on Charge</text>
+        <text x="177" y="102" font-size="12px" font-family="monospace" fill="#3fb950" text-anchor="middle">--force Override · /swap_battery Resume</text>
+      </g>
+
+      <g transform="translate(20, 224)">
+        <rect width="355" height="128" rx="8" fill="#161b22" stroke="#58a6ff" stroke-width="1"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#58a6ff" text-anchor="middle">PatrolManager (M10)</text>
+        <text x="177" y="52" font-size="12.5px" fill="#c9d1d9" text-anchor="middle">/patrol_rooms Action Server (Sequential Stops)</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">Configurable loops · dwell_seconds · return_to_dock</text>
+        <text x="177" y="102" font-size="12px" font-family="monospace" fill="#58a6ff" text-anchor="middle">Scheduled Tour Intervals (--schedule N)</text>
+      </g>
+    </g>
+
+    <!-- Card 2.4: WormholeDatabase & 8 Room Graph -->
+    <g transform="translate(1325, 582)">
+      <rect width="395" height="375" rx="10" fill="#0d1117" stroke="#8957e5" stroke-width="1.5"/>
+      <text x="197" y="35" font-size="20px" font-weight="900" fill="#bc8cff" text-anchor="middle">🗄️ WormholeDatabase</text>
+      <text x="197" y="62" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">SQLite3 Relational Graph (M3)</text>
+
+      <g transform="translate(20, 80)">
+        <rect width="355" height="126" rx="8" fill="#161b22"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#d29922" text-anchor="middle">8 Rooms · 18 Directed Edges</text>
+        <text x="177" y="52" font-size="11.5px" fill="#c9d1d9" text-anchor="middle">hall · bedroom_1/2/3 · bathroom · study · kitchen · dining</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">Room Bounds (xmin..ymax) + Spawn Poses</text>
+        <text x="177" y="102" font-size="12px" fill="#8b949e" text-anchor="middle">is_open Flags + Reset on Startup Policy</text>
+      </g>
+
+      <g transform="translate(20, 224)">
+        <rect width="355" height="128" rx="8" fill="#161b22"/>
+        <text x="177" y="26" font-size="15px" font-weight="900" fill="#d29922" text-anchor="middle">Locations &amp; Semantic Zones</text>
+        <text x="177" y="52" font-size="12.5px" fill="#c9d1d9" text-anchor="middle">13 Locations: charging_dock, master_bed, fridge...</text>
+        <text x="177" y="76" font-size="12px" fill="#8b949e" text-anchor="middle">NO_GO &amp; SLOW_ZONE Polygon JSON Tables</text>
+        <text x="177" y="102" font-size="12px" font-family="monospace" fill="#d29922" text-anchor="middle">wormhole_db_lib · wormhole_db.py</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="conn_2_to_3">
+    <line x1="900" y1="980" x2="900" y2="1060" stroke="#bc8cff" stroke-width="3" marker-end="url(#arrow_purple)"/>
+    <rect x="480" y="1000" width="840" height="40" rx="20" fill="#161b22" stroke="#8957e5" stroke-width="2"/>
+    <text x="900" y="1025" font-size="14px" font-weight="800" fill="#bc8cff" text-anchor="middle" font-family="monospace">⚡ /bt_navigator/navigate_to_pose · /load_map · /closed_doors_cloud · /zone_clouds</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 3: NAV2 PIPELINE, BARRIER COSTMAPS & AMCL LOCALIZATION (M2, M6-M8)  -->
+  <!-- ========================================================================= -->
+  <g id="layer_3">
+    <rect x="50" y="1060" width="1700" height="300" rx="14" fill="url(#l3_card)" stroke="#d29922" stroke-width="2.5"/>
+    <rect x="50" y="1060" width="1700" height="48" fill="url(#l3_header)" clip-path="url(#clip_l3)"/>
+    <text x="900" y="1091" font-size="18px" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1px">LAYER 3: NAV2 NAVIGATION PIPELINE, BARRIER COSTMAPS &amp; PER-ROOM AMCL (M2, M6, M7, M8)</text>
+
+    <g transform="translate(80, 1122)">
+      <rect width="805" height="220" rx="10" fill="#0d1117" stroke="#d29922" stroke-width="1.5"/>
+      <text x="402" y="32" font-size="17px" font-weight="900" fill="#d29922" text-anchor="middle">🗺️ Nav2 Stack &amp; Dynamic Barrier Layers (multimap_nav2_params.yaml)</text>
+      <text x="402" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Live Door &amp; Zone PointCloud Injection into Both Local &amp; Global Costmaps</text>
+
+      <g transform="translate(28, 75)">
+        <rect width="235" height="125" rx="8" fill="#161b22" stroke="#f85149" stroke-width="1.5"/>
+        <text x="117" y="28" font-size="15px" font-weight="900" fill="#ff7b72" text-anchor="middle">door_barrier_layer</text>
+        <text x="117" y="54" font-size="12px" font-family="monospace" fill="#58a6ff" text-anchor="middle">/closed_doors_cloud</text>
+        <text x="117" y="78" font-size="12px" font-family="monospace" fill="#d29922" text-anchor="middle">/zone_obstacles_cloud</text>
+        <text x="117" y="105" font-size="12px" fill="#c9d1d9" text-anchor="middle">Blocks Closed Doors &amp; NO_GO</text>
+      </g>
+
+      <g transform="translate(285, 75)">
+        <rect width="235" height="125" rx="8" fill="#161b22" stroke="#d29922" stroke-width="1.5"/>
+        <text x="117" y="28" font-size="15px" font-weight="900" fill="#d29922" text-anchor="middle">Planner &amp; BT Server</text>
+        <text x="117" y="54" font-size="12px" fill="#c9d1d9" text-anchor="middle">Smac / NavFn Planner</text>
+        <text x="117" y="78" font-size="12px" fill="#c9d1d9" text-anchor="middle">1 Hz BT Replanning</text>
+        <text x="117" y="105" font-size="12px" font-family="monospace" fill="#d29922" text-anchor="middle">Spin · BackUp · Wait</text>
+      </g>
+
+      <g transform="translate(542, 75)">
+        <rect width="235" height="125" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.5"/>
+        <text x="117" y="28" font-size="15px" font-weight="900" fill="#3fb950" text-anchor="middle">Controller Server</text>
+        <text x="117" y="54" font-size="12px" fill="#c9d1d9" text-anchor="middle">Regulated Pure Pursuit</text>
+        <text x="117" y="78" font-size="12px" font-family="monospace" fill="#3fb950" text-anchor="middle">desired_linear_vel</text>
+        <text x="117" y="105" font-size="12px" fill="#c9d1d9" text-anchor="middle">Live Speed &amp; SLOW_ZONE</text>
+      </g>
+    </g>
+
+    <g transform="translate(915, 1122)">
+      <rect width="805" height="220" rx="10" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
+      <text x="402" y="32" font-size="20px" font-weight="900" fill="#58a6ff" text-anchor="middle">🎯 Per-Room AMCL &amp; On-The-Fly Map Switching (M2 &amp; M5)</text>
+      <text x="402" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Zero-Interruption Transitions Across All 8 Tight 0.025 m/px Occupancy Grids</text>
+
+      <g transform="translate(30, 75)">
+        <rect width="355" height="125" rx="8" fill="#161b22"/>
+        <text x="177" y="28" font-size="16px" font-weight="900" fill="#58a6ff" text-anchor="middle">nav2_map_server + 8 Room Maps</text>
+        <text x="177" y="54" font-size="13px" fill="#c9d1d9" text-anchor="middle">hall · bedroom_1..3 · bathroom · study · kitchen · dining</text>
+        <text x="177" y="78" font-size="12px" font-family="monospace" fill="#3fb950" text-anchor="middle">/map_server/load_map &lt;room&gt;_map.yaml</text>
+        <text x="177" y="104" font-size="12px" fill="#8b949e" text-anchor="middle">World-Aligned Origins @ 0.025 m/px Resolution</text>
+      </g>
+
+      <g transform="translate(420, 75)">
+        <rect width="355" height="125" rx="8" fill="#161b22"/>
+        <text x="177" y="28" font-size="16px" font-weight="900" fill="#3fb950" text-anchor="middle">nav2_amcl (multimap_amcl.yaml)</text>
+        <text x="177" y="54" font-size="13px" fill="#c9d1d9" text-anchor="middle">Continuous TF Seed via /initialpose</text>
+        <text x="177" y="78" font-size="12px" font-family="monospace" fill="#58a6ff" text-anchor="middle">origin_shift = 0.000m · TF: map -&gt; odom</text>
+        <text x="177" y="104" font-size="12px" fill="#8b949e" text-anchor="middle">Instant Costmap Clear on Doorway Crossing</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="conn_3_to_4">
+    <line x1="900" y1="1360" x2="900" y2="1440" stroke="#d29922" stroke-width="3" marker-end="url(#arrow_amber)"/>
+    <rect x="550" y="1380" width="700" height="40" rx="20" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+    <text x="900" y="1405" font-size="14px" font-weight="800" fill="#d29922" text-anchor="middle" font-family="monospace">🔀 /cmd_vel_nav -&gt; twist_mux · Stage-2 /cmd_vel Dock Servo</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 4: BATTERY WATCHDOG, APRILTAG PRECISION DOCK & SAFETY (M9)          -->
+  <!-- ========================================================================= -->
+  <g id="layer_4">
+    <rect x="50" y="1440" width="1700" height="330" rx="14" fill="url(#l4_card)" stroke="#238636" stroke-width="2.5"/>
+    <rect x="50" y="1440" width="1700" height="48" fill="url(#l4_header)" clip-path="url(#clip_l4)"/>
+    <text x="900" y="1471" font-size="18px" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1px">LAYER 4: BATTERY WATCHDOG, STAGE-2 APRILTAG 36H11 DOCKING &amp; SAFETY ARBITRATION (M9)</text>
+
+    <g transform="translate(80, 1502)">
+      <rect width="533" height="248" rx="10" fill="#0d1117" stroke="#3fb950" stroke-width="1.5"/>
+      <text x="266" y="34" font-size="19px" font-weight="900" fill="#3fb950" text-anchor="middle">🔋 battery_dock_manager (C++ &amp; Py)</text>
+      <text x="266" y="60" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Continuous Runtime Discharge &amp; Charge Engine</text>
+      <rect x="20" y="78" width="493" height="150" rx="8" fill="#161b22"/>
+      <text x="40" y="106" font-size="13px" fill="#c9d1d9">● Live params: full_runtime_minutes · charge_time_seconds</text>
+      <text x="40" y="132" font-size="13px" fill="#c9d1d9">● Broadcasts static TF: map -&gt; charging_dock (5.25, -1.20)</text>
+      <text x="40" y="158" font-size="13px" fill="#3fb950">● Publishes /battery_state · /robot_status · /battery_marker</text>
+      <text x="40" y="186" font-size="12px" font-family="monospace" fill="#58a6ff">Services: /set_battery · /dock_now · /swap_battery</text>
+      <text x="40" y="210" font-size="12px" fill="#8b949e">Auto-Resume paused goal immediately after recharge or swap</text>
+    </g>
+
+    <g transform="translate(633, 1502)">
+      <rect width="533" height="248" rx="10" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5"/>
+      <text x="266" y="34" font-size="19px" font-weight="900" fill="#58a6ff" text-anchor="middle">🎯 Stage-2 AprilTag 36h11 Precision Dock</text>
+      <text x="266" y="60" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Visual Servo + TF2 / LiDAR Geometric Fallback</text>
+      <rect x="20" y="78" width="493" height="150" rx="8" fill="#161b22"/>
+      <text x="40" y="106" font-size="13px" fill="#c9d1d9">1. Stage 1: Cross-room Nav2 arrival at staging (4.70, -1.20)</text>
+      <text x="40" y="132" font-size="13px" fill="#c9d1d9">2. Stage 2: OpenCV ArUco DICT_APRILTAG_36h11 ID=0 Servo</text>
+      <text x="40" y="158" font-size="13px" fill="#58a6ff">   Aligns centerline (lat &lt; 0.02m) + yaw + tz target distance</text>
+      <text x="40" y="186" font-size="12px" font-family="monospace" fill="#3fb950">/apriltag_dock_detected · /apriltag_dock_pose</text>
+      <text x="40" y="210" font-size="12px" fill="#8b949e">Seamless TF2 + /scan fallback in headless gui:=false runs</text>
+    </g>
+
+    <g transform="translate(1186, 1502)">
+      <rect width="534" height="248" rx="10" fill="#0d1117" stroke="#f85149" stroke-width="1.5"/>
+      <text x="267" y="34" font-size="19px" font-weight="900" fill="#ff7b72" text-anchor="middle">🛡️ Mode Control &amp; Velocity Safety</text>
+      <text x="267" y="60" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Robot Mode State Machine + Workshop 3 Safety Layers</text>
+      <rect x="20" y="78" width="494" height="150" rx="8" fill="#161b22"/>
+      <text x="40" y="106" font-size="13px" fill="#c9d1d9">● /set_robot_mode: IDLE · AUTONOMOUS · DOCKING · CHARGING</text>
+      <text x="40" y="132" font-size="13px" fill="#ff7b72">● EMERGENCY_STOP latch + CLEAR_ESTOP clean unlock</text>
+      <text x="40" y="158" font-size="13px" fill="#d29922">● twist_mux &amp; optional safety_zone_controller (py/cpp)</text>
+      <text x="40" y="186" font-size="12px" font-family="monospace" fill="#ff7b72">/cmd_vel -&gt; diff_drive_controller / real_robot</text>
+      <text x="40" y="210" font-size="12px" fill="#8b949e">Preserves all Workshop 3 safety guards cleanly</text>
+    </g>
+  </g>
+
+  <g id="conn_4_to_5">
+    <line x1="900" y1="1770" x2="900" y2="1850" stroke="#3fb950" stroke-width="3" marker-end="url(#arrow_green)"/>
+    <rect x="630" y="1790" width="540" height="40" rx="20" fill="#161b22" stroke="#238636" stroke-width="2"/>
+    <text x="900" y="1815" font-size="14px" font-weight="800" fill="#3fb950" text-anchor="middle" font-family="monospace">✅ Final Safe Velocity Commands (/cmd_vel)</text>
+  </g>
+
+  <!-- ========================================================================= -->
+  <!-- LAYER 5: SIMULATOR ENGINES & RASPBERRY PI HARDWARE DEPLOYMENT (M1 & M11)  -->
+  <!-- ========================================================================= -->
+  <g id="layer_5">
+    <rect x="50" y="1850" width="1700" height="320" rx="14" fill="url(#l5_card)" stroke="#30363d" stroke-width="2.5"/>
+    <rect x="50" y="1850" width="1700" height="48" fill="url(#l5_header)" clip-path="url(#clip_l5)"/>
+    <text x="900" y="1881" font-size="18px" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="1px">LAYER 5: MULTI-BACKEND SIMULATION &amp; RASPBERRY PI REAL HARDWARE DEPLOYMENT (M1, M6 &amp; M11)</text>
+
+    <g transform="translate(80, 1912)">
+      <rect width="533" height="238" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+      <text x="266" y="32" font-size="19px" font-weight="900" fill="#58a6ff" text-anchor="middle">🌐 AWS 8-Room Simulation World (M1 &amp; M6)</text>
+      <text x="266" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Gazebo Classic 11 • Ignition Fortress • Modern Gz Sim</text>
+      <rect x="20" y="75" width="493" height="145" rx="8" fill="#161b22"/>
+      <text x="40" y="104" font-size="13px" font-weight="700" fill="#58a6ff">big_home.world (24.2m × 18.2m Residential Home)</text>
+      <text x="40" y="128" font-size="13px" fill="#3fb950">68 AWS Furniture Props + big_home_floor + charging_dock</text>
+      <text x="40" y="152" font-size="13px" fill="#d29922">Parameterized Room Spawn (spawn_x, spawn_y, spawn_yaw)</text>
+      <text x="40" y="178" font-size="12px" fill="#8b949e">Sensors: 360° LiDAR (/scan) · RGB Camera · 6-DOF IMU · /odom</text>
+      <text x="40" y="202" font-size="12px" font-family="monospace" fill="#58a6ff">multi_map_navigation_bringup.launch.py sim:=ign|classic|gz</text>
+    </g>
+
+    <g transform="translate(633, 1912)">
+      <rect width="533" height="238" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+      <text x="266" y="32" font-size="19px" font-weight="900" fill="#bc8cff" text-anchor="middle">⚙️ Unchanged Workshop 3 Foundation</text>
+      <text x="266" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">10 Zero-Modified Core Packages + ros2_control</text>
+      <rect x="20" y="75" width="493" height="145" rx="8" fill="#161b22"/>
+      <text x="40" y="104" font-size="13px" font-weight="700" fill="#bc8cff">mobile_robot_{description,controller,bringup,firmware}</text>
+      <text x="40" y="128" font-size="11.5px" fill="#c9d1d9">mobile_robot_{gazebo,mapping,localization,planning,motion,navigation}</text>
+      <text x="40" y="152" font-size="13px" fill="#c9d1d9">Workshop 4 lives cleanly in mobile_robot_multimap + msgs</text>
+      <text x="40" y="178" font-size="12px" fill="#8b949e">Diff-Drive Kinematics + twist_mux + SLAM Toolbox configs</text>
+      <text x="40" y="202" font-size="12px" font-family="monospace" fill="#bc8cff">55-Check Automated Suite: scripts/verify_workshop4.py</text>
+    </g>
+
+    <g transform="translate(1186, 1912)">
+      <rect width="534" height="238" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+      <text x="267" y="32" font-size="19px" font-weight="900" fill="#ff7b72" text-anchor="middle">🍓 Raspberry Pi Edge Hardware (M11)</text>
+      <text x="267" y="58" font-size="13px" font-weight="700" fill="#8b949e" text-anchor="middle">Physical Robot Hardware Bringup + Wi-Fi ROS_DOMAIN_ID=42</text>
+      <rect x="20" y="75" width="494" height="145" rx="8" fill="#161b22"/>
+      <text x="40" y="104" font-size="13px" font-weight="700" fill="#ff7b72">RPLiDAR (rplidar_a1_launch.py) &amp; YDLidar Drivers</text>
+      <text x="40" y="128" font-size="13px" fill="#c9d1d9">v4l2_camera (AprilTag 36h11) · /dev/robot_mcu · /dev/rplidar</text>
+      <text x="40" y="152" font-size="13px" font-weight="700" fill="#d29922">Headless Pi Compute + Remote Workstation Laptop RViz2</text>
+      <text x="40" y="178" font-size="12px" fill="#8b949e">Persistent udev symlinks (CP210x serial guard) + use_sim_time:=false</text>
+      <text x="40" y="202" font-size="11px" font-family="monospace" fill="#ff7b72">ros2 launch mobile_robot_multimap hardware_multimap_navigation.launch.py</text>
+    </g>
+  </g>
+
+  <!-- FOOTER BANNER -->
+  <g transform="translate(50, 2210)">
+    <rect width="1700" height="160" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <text x="850" y="42" font-size="20px" font-weight="900" fill="#58a6ff" text-anchor="middle">AUTHOR &amp; MAINTAINER: RAHUL RAMASAMY</text>
+    <text x="850" y="70" font-size="14px" font-weight="700" fill="#8b949e" text-anchor="middle">GitHub: rahul-r-joshua • LinkedIn: rahul-ramasamy-in • Email: rahul.r.joshua123@gmail.com</text>
+    <text x="850" y="98" font-size="14px" fill="#c9d1d9" text-anchor="middle">ROS 2 Multi-Map Autonomous Navigation Masterclass (Workshop 4) • 55-Check Automated Verification Suite (100% Passed)</text>
+
+    <g transform="translate(250, 115)">
+      <rect width="260" height="30" rx="15" fill="#1f6feb" opacity="0.2"/>
+      <rect width="260" height="30" rx="15" fill="none" stroke="#58a6ff" stroke-width="1"/>
+      <text x="130" y="20" font-size="13px" font-weight="800" fill="#58a6ff" text-anchor="middle">✓ 12 Packages Built</text>
+    </g>
+    <g transform="translate(550, 115)">
+      <rect width="260" height="30" rx="15" fill="#8957e5" opacity="0.2"/>
+      <rect width="260" height="30" rx="15" fill="none" stroke="#bc8cff" stroke-width="1"/>
+      <text x="130" y="20" font-size="13px" font-weight="800" fill="#bc8cff" text-anchor="middle">✓ Dual C++ &amp; Python Stack</text>
+    </g>
+    <g transform="translate(850, 115)">
+      <rect width="260" height="30" rx="15" fill="#238636" opacity="0.2"/>
+      <rect width="260" height="30" rx="15" fill="none" stroke="#3fb950" stroke-width="1"/>
+      <text x="130" y="20" font-size="13px" font-weight="800" fill="#3fb950" text-anchor="middle">✓ Doors · Zones · AprilTag Dock</text>
+    </g>
+    <g transform="translate(1150, 115)">
+      <rect width="260" height="30" rx="15" fill="#d29922" opacity="0.2"/>
+      <rect width="260" height="30" rx="15" fill="none" stroke="#d29922" stroke-width="1"/>
+      <text x="130" y="20" font-size="13px" font-weight="800" fill="#d29922" text-anchor="middle">✓ Classic · Ign · Gz · Pi Edge</text>
+    </g>
+  </g>
+</svg>

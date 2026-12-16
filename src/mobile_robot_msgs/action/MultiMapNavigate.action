@@ -1,0 +1,16 @@
+# Goal: Target either by semantic location name OR by target_map + target_pose
+geometry_msgs/PoseStamped target_pose
+string target_map
+string target_location
+bool force_goal
+---
+# Result: Final completion status and diagnostic summary
+bool success
+string message
+string final_map
+---
+# Feedback: Active room map, navigation phase, remaining distance, and battery level
+string current_map
+string status
+float32 distance_remaining
+float32 battery_percentage

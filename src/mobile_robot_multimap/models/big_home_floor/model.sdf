@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="big_home_floor">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <pose>0 0 -0.01 0 0 0</pose>
+        <geometry>
+          <box>
+            <size>24.2 18.2 0.02</size>
+          </box>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>100</mu>
+              <mu2>50</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="visual">
+        <pose>0 0 -0.01 0 0 0</pose>
+        <cast_shadows>false</cast_shadows>
+        <geometry>
+          <box>
+            <size>24.2 18.2 0.02</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://big_home_floor/materials/scripts</uri>
+            <uri>model://big_home_floor/materials/textures</uri>
+            <name>BigHome/HardwoodFloor</name>
+          </script>
+          <ambient>0.74 0.60 0.46 1</ambient>
+          <diffuse>0.80 0.66 0.50 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

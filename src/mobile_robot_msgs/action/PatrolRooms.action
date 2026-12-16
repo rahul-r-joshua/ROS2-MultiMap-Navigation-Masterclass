@@ -1,0 +1,21 @@
+# Multi-Waypoint / Room Patrol Tour Goal
+string[] targets
+int32 loops
+bool return_to_dock
+float32 dwell_seconds
+bool force_goal
+---
+# Result
+bool success
+int32 stops_completed
+string final_map
+string message
+---
+# Live Feedback
+int32 current_index
+int32 total_stops
+int32 current_loop
+string current_target
+string current_map
+string status
+float32 battery_percentage

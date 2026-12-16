@@ -1,0 +1,7 @@
+string from_map
+string to_map
+bool is_open
+bool bidirectional
+---
+bool success
+string message

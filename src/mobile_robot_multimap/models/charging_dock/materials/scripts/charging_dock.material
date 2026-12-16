@@ -1,0 +1,17 @@
+material ChargingDock/AprilTag36h11Id0
+{
+  technique
+  {
+    pass
+    {
+      ambient 1.0 1.0 1.0 1.0
+      diffuse 1.0 1.0 1.0 1.0
+      specular 0.05 0.05 0.05 1.0
+      texture_unit
+      {
+        texture apriltag_36h11_id0.png
+        filtering none
+      }
+    }
+  }
+}

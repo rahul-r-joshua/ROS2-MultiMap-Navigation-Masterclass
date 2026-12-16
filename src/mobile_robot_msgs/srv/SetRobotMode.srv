@@ -1,0 +1,5 @@
+# Set Robot Operating Mode: IDLE, AUTONOMOUS, DOCKING, CHARGING, EMERGENCY_STOP, CLEAR_ESTOP
+string mode
+---
+bool success
+string message

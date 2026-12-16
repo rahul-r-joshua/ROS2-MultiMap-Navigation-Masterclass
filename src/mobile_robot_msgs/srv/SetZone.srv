@@ -1,0 +1,10 @@
+string name
+string room_name
+string zone_type
+geometry_msgs/Point[] vertices
+float32 speed_limit
+bool enabled
+bool remove
+---
+bool success
+string message

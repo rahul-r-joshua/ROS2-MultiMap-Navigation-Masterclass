@@ -1,0 +1,163 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="charging_dock">
+    <static>true</static>
+    <link name="link">
+      <!-- Sleek dark slate floor apron (zero LiDAR obstacle height) -->
+      <visual name="base_pad_visual">
+        <pose>-0.50 0 0.006 0 0 0</pose>
+        <geometry><box><size>1.04 0.76 0.012</size></box></geometry>
+        <material>
+          <ambient>0.10 0.12 0.15 1</ambient>
+          <diffuse>0.14 0.17 0.21 1</diffuse>
+        </material>
+      </visual>
+      <!-- Illuminated neon emerald perimeter bezel strips on pad -->
+      <visual name="pad_border_front">
+        <pose>-1.01 0 0.014 0 0 0</pose>
+        <geometry><box><size>0.03 0.76 0.006</size></box></geometry>
+        <material>
+          <ambient>0.05 0.90 0.42 1</ambient>
+          <diffuse>0.10 1.00 0.48 1</diffuse>
+          <emissive>0.08 0.75 0.34 1</emissive>
+        </material>
+      </visual>
+      <visual name="pad_border_left">
+        <pose>-0.50 0.365 0.014 0 0 0</pose>
+        <geometry><box><size>1.04 0.03 0.006</size></box></geometry>
+        <material>
+          <ambient>0.05 0.90 0.42 1</ambient>
+          <diffuse>0.10 1.00 0.48 1</diffuse>
+          <emissive>0.08 0.75 0.34 1</emissive>
+        </material>
+      </visual>
+      <visual name="pad_border_right">
+        <pose>-0.50 -0.365 0.014 0 0 0</pose>
+        <geometry><box><size>1.04 0.03 0.006</size></box></geometry>
+        <material>
+          <ambient>0.05 0.90 0.42 1</ambient>
+          <diffuse>0.10 1.00 0.48 1</diffuse>
+          <emissive>0.08 0.75 0.34 1</emissive>
+        </material>
+      </visual>
+      <!-- Center glowing green alignment lane + lateral chevrons -->
+      <visual name="pad_guide_stripe">
+        <pose>-0.48 0 0.014 0 0 0</pose>
+        <geometry><box><size>0.74 0.08 0.005</size></box></geometry>
+        <material>
+          <ambient>0.10 0.92 0.40 1</ambient>
+          <diffuse>0.15 1.00 0.48 1</diffuse>
+          <emissive>0.12 0.80 0.35 1</emissive>
+        </material>
+      </visual>
+      <visual name="pad_chevron_left">
+        <pose>-0.28 0.11 0.014 0 0 -0.60</pose>
+        <geometry><box><size>0.22 0.04 0.005</size></box></geometry>
+        <material>
+          <ambient>0.10 0.92 0.40 1</ambient>
+          <diffuse>0.15 1.00 0.48 1</diffuse>
+          <emissive>0.10 0.72 0.30 1</emissive>
+        </material>
+      </visual>
+      <visual name="pad_chevron_right">
+        <pose>-0.28 -0.11 0.014 0 0 0.60</pose>
+        <geometry><box><size>0.22 0.04 0.005</size></box></geometry>
+        <material>
+          <ambient>0.10 0.92 0.40 1</ambient>
+          <diffuse>0.15 1.00 0.48 1</diffuse>
+          <emissive>0.10 0.72 0.30 1</emissive>
+        </material>
+      </visual>
+
+      <!-- Upright charging tower backplate (real LiDAR obstacle) -->
+      <collision name="tower_collision">
+        <pose>0.05 0 0.24 0 0 0</pose>
+        <geometry><box><size>0.16 0.58 0.48</size></box></geometry>
+      </collision>
+      <visual name="tower_visual">
+        <pose>0.05 0 0.24 0 0 0</pose>
+        <geometry><box><size>0.16 0.58 0.48</size></box></geometry>
+        <material>
+          <ambient>0.13 0.15 0.19 1</ambient>
+          <diffuse>0.20 0.23 0.28 1</diffuse>
+        </material>
+      </visual>
+      <!-- Neon emerald vertical accent pillars & top LED visor -->
+      <visual name="tower_pillar_left">
+        <pose>-0.032 0.27 0.24 0 0 0</pose>
+        <geometry><box><size>0.014 0.03 0.46</size></box></geometry>
+        <material>
+          <ambient>0.08 0.92 0.44 1</ambient>
+          <diffuse>0.12 1.00 0.50 1</diffuse>
+          <emissive>0.10 0.80 0.38 1</emissive>
+        </material>
+      </visual>
+      <visual name="tower_pillar_right">
+        <pose>-0.032 -0.27 0.24 0 0 0</pose>
+        <geometry><box><size>0.014 0.03 0.46</size></box></geometry>
+        <material>
+          <ambient>0.08 0.92 0.44 1</ambient>
+          <diffuse>0.12 1.00 0.50 1</diffuse>
+          <emissive>0.10 0.80 0.38 1</emissive>
+        </material>
+      </visual>
+      <visual name="tower_led_bar">
+        <pose>-0.032 0 0.41 0 0 0</pose>
+        <geometry><box><size>0.016 0.48 0.045</size></box></geometry>
+        <material>
+          <ambient>0.10 0.94 0.46 1</ambient>
+          <diffuse>0.15 1.00 0.52 1</diffuse>
+          <emissive>0.15 0.88 0.42 1</emissive>
+        </material>
+      </visual>
+
+      <!-- AprilTag 36h11 ID=0 visual fiducial plaque at camera optical height (z=0.17m) -->
+      <visual name="apriltag_backing">
+        <pose>-0.032 0 0.17 0 0 0</pose>
+        <geometry><box><size>0.004 0.20 0.20</size></box></geometry>
+        <material>
+          <ambient>0.98 0.98 0.98 1</ambient>
+          <diffuse>1.0 1.0 1.0 1</diffuse>
+        </material>
+      </visual>
+      <visual name="apriltag_plaque">
+        <pose>-0.035 0 0.17 0 0 0</pose>
+        <geometry><box><size>0.002 0.18 0.18</size></box></geometry>
+        <material>
+          <script>
+            <uri>model://charging_dock/materials/scripts</uri>
+            <uri>model://charging_dock/materials/textures</uri>
+            <name>ChargingDock/AprilTag36h11Id0</name>
+          </script>
+          <ambient>1.0 1.0 1.0 1</ambient>
+          <diffuse>1.0 1.0 1.0 1</diffuse>
+          <pbr>
+            <metal>
+              <albedo_map>model://charging_dock/materials/textures/apriltag_36h11_id0.png</albedo_map>
+              <roughness>0.9</roughness>
+              <metalness>0.0</metalness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+
+      <!-- Twin metallic charging contact blades flanking the AprilTag -->
+      <visual name="contact_left">
+        <pose>-0.033 0.17 0.08 0 0 0</pose>
+        <geometry><box><size>0.012 0.06 0.08</size></box></geometry>
+        <material>
+          <ambient>0.82 0.70 0.22 1</ambient>
+          <diffuse>0.92 0.80 0.28 1</diffuse>
+        </material>
+      </visual>
+      <visual name="contact_right">
+        <pose>-0.033 -0.17 0.08 0 0 0</pose>
+        <geometry><box><size>0.012 0.06 0.08</size></box></geometry>
+        <material>
+          <ambient>0.82 0.70 0.22 1</ambient>
+          <diffuse>0.92 0.80 0.28 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
